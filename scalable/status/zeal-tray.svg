@@ -1,0 +1,12 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#444444; } .ColorScheme-Highlight { color:#4285f4; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }</style>
+  <linearGradient id="a" x1="1" x2="0" y1=".5" y2=".5">
+   <stop stop-color="#f00" offset="0"/>
+   <stop stop-color="#ff006e" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-.00288 .002327) scale(.9999) translate(.008396 .009761) scale(.9995)" d="m7.598 0-4.146 0.003906c-1.058 0-2.01 0.8302-2.01 1.924v18.15c0 1.094 0.9519 1.924 2.01 1.924h4.146zm-4.146 1.83 2.31 0.00586v18.32h-2.31c-0.1531 0-0.1777-0.06564-0.1777-0.08984v-18.15c0-0.02362 0.02495-0.08984 0.1777-0.08984z" fill="url(#a)" opacity=".35"/>
+ <path transform="translate(-.00288 .002327) scale(.9999) translate(.008396 .009761) scale(.9995)" d="m18.56-0.009766-7.57 0.009766-4.227 0.003906a1.001 1.001 0 0 0-1 1v19.99a1 1 0 0 0 1 1h11.8c1.061 0 1.998-0.8425 1.998-1.928v-18.15c0-1.084-0.9383-1.928-1.998-1.928zm-7.57 1.846h7.572c0.1387 0 0.1621 0.05967 0.1621 0.0918v18.15c0 0.02989-0.02462 0.0918-0.1621 0.0918h-10.96v-18.32z" fill="url(#a)"/>
+ <path transform="translate(-.00288 .002327) scale(.9999) translate(.008396 .009761) scale(.9995)" d="m10.28 5.24c-0.9735-0.0144-0.9735 1.453 0 1.44h4.416l-5.014 8.963c-0.3183 0.4782 0.02309 1.119 0.5977 1.119h5.762c0.9735 0.0144 0.9735-1.454 0-1.44h-4.414l5.014-8.963c0.3183-0.4784-0.02503-1.118-0.5996-1.119z" fill="url(#a)"/>
+</svg>

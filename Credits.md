@@ -1983,3 +1983,14 @@ This file lists the third-party icon themes, icon sets, artwork, and upstream so
 - **Changes made:** Integrated into this icon theme. No additional per-source modification details were recorded in the credits table.
 - **Attribution:** Yaru++ icon theme © 2019-2020 Andrea Bonanni & Gustavo Costa; based on Ubuntu Yaru. Includes/derives assets credited to Ubuntu Yaru developers, Suru Icons (Sam Hewitt), Adwaita Icons (GNOME Project), and Papirus (Alexey Varfolomeev).
 - **Notes:** Repo indicates GPL-3.0 and additional licensing info (COPYING/CREDITS). Readme credits list Yaru, Suru, Adwaita, Papirus components; treat as mixed-license and comply with upstream licenses for included assets.
+
+### Quick man icon
+
+- **Author:** Delapouite
+- **Icon Pack:** Game-icons.net
+- **License:** Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+- **License URL:** https://creativecommons.org/licenses/by/3.0/
+- **Source:** https://game-icons.net/1x1/delapouite/quick-man.html
+- **Repository:** https://github.com/game-icons/icons
+- **Author Website:** https://delapouite.com/
+- **Modifications:** Resized and recolored for BeautyBeam.

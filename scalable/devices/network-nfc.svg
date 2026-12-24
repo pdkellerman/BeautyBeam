@@ -1,0 +1,14 @@
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x2="0" y2="1">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" x2="0" y1="1">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-.00285 -8e-4) scale(1) translate(.0026 .002753) scale(.9999)" d="m17.78 7.109a3.556 3.556 0 0 0-1.361 0.2715 3.556 3.556 0 0 0-2.193 3.285v39.12c0 7.812 6.41 14.22 14.22 14.22a3.556 3.556 0 0 0 3.557-3.557 3.556 3.556 0 0 0-3.557-3.555c-3.968 0-7.111-3.143-7.111-7.113v-30.53l11.71 11.71a3.556 3.556 0 0 0 5.029 0 3.556 3.556 0 0 0 0-5.029l-17.78-17.78a3.556 3.556 0 0 0-2.516-1.043z" fill="url(#b)"/>
+ <path transform="translate(-.00285 -8e-4) scale(1) matrix(.9999 0 0 .9999 .0026 .002753)" d="m35.56-0.001953a3.556 3.556 0 0 0-3.557 3.557 3.556 3.556 0 0 0 3.557 3.555c3.968 0 7.111 3.143 7.111 7.113v30.53l-11.71-11.71a3.556 3.556 0 0 0-5.029 0 3.556 3.556 0 0 0 0 5.029l17.78 17.78a3.556 3.556 0 0 0 6.07-2.514v-39.12c0-7.812-6.41-14.22-14.22-14.22z" fill="url(#a)"/>
+</svg>
