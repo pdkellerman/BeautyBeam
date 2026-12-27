@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="1.414" clip-rule="evenodd" viewBox="0 0 64 64"><linearGradient id="a" x2="1" gradientTransform="rotate(-89.73 46.097 14.13)scale(55.7506)" gradientUnits="userSpaceOnUse" transform="translate(-4.001 -4.572)scale(1.143)"><stop offset="0" stop-color="#0087bd"/><stop offset="1" stop-color="#17c7e1"/></linearGradient><linearGradient id="b" x2="1" gradientTransform="rotate(-89.36 43.902 12.682)scale(41.4126)" gradientUnits="userSpaceOnUse" transform="translate(-4.001 -4.572)scale(1.143)"><stop offset="0" stop-color="#0926b8"/><stop offset="1" stop-color="#546bdc"/></linearGradient><g fill-rule="nonzero"><path fill="url(#a)" d="M31.65 4.002a6.55 6.55 0 0 0-3.387.849l-19.03 10.82a6.35 6.35 0 0 0-3.234 5.514v21.63a6.35 6.35 0 0 0 3.234 5.514l19.57 5.909a6.56 6.56 0 0 0 6.468 0l12.44-7.296a6.35 6.35 0 0 0 3.234-5.514l6.047-20.25a6.35 6.35 0 0 0-3.234-5.515l-19.03-10.82a6.55 6.55 0 0 0-3.081-.85z" transform="translate(-4.001 -4.572)scale(1.143)"/><path fill="url(#b)" d="M56.45 18.62 7.32 46.65a6.5 6.5 0 0 0 1.921 1.682l19.03 10.82a6.57 6.57 0 0 0 6.47 0l19.03-10.82a6.36 6.36 0 0 0 3.235-5.513v-21.63a6.3 6.3 0 0 0-.553-2.568z" transform="translate(-4.001 -4.572)scale(1.143)"/></g></svg>
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="b" y1="1">
+   <stop stop-color="#06f" offset="0"/>
+   <stop stop-color="#95f" offset="1"/>
+  </linearGradient>
+  <linearGradient id="a" y1="1">
+   <stop stop-color="#3daee9" offset="0"/>
+   <stop stop-color="#1cdc9a" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(.009644 -.007672) scale(1) matrix(2.171 0 0 2.171 -28.8 -28.3)" d="m28.08 13.04c-0.6276-0.01503-1.247 0.1403-1.791 0.4473l-10.08 5.693c-1.06 0.5986-1.711 1.705-1.711 2.902v11.38c-1e-6 1.197 0.6516 2.304 1.711 2.902l10.36 3.109c1.059 0.5986 2.364 0.5986 3.424 0l6.588-3.84c1.06-0.5985 1.711-1.705 1.711-2.902l3.201-10.65c7.7e-5 -1.197-0.6514-2.304-1.711-2.902l-10.08-5.693c-0.4963-0.28-1.056-0.434-1.629-0.4473z" fill="url(#a)"/>
+ <path transform="translate(.009644 -.007672) scale(1) matrix(2.171 0 0 2.171 -28.8 -28.3)" d="m41.2 20.73-26.01 14.75a3.424 3.351 0 0 0 1.016 0.8848l10.07 5.693a3.424 3.351 0 0 0 3.426 0l10.07-5.693a3.424 3.351 0 0 0 1.711-2.902v-11.38a3.424 3.351 0 0 0-0.293-1.352z" fill="url(#b)"/>
+</svg>

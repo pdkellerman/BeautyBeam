@@ -1,25 +1,32 @@
-<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
  <defs>
-  <linearGradient id="d" x2="0" y1="1">
-   <stop stop-color="#ff0001" offset="0"/>
-   <stop stop-color="#ec3dc4" offset="1"/>
-  </linearGradient>
-  <linearGradient id="c" x2="0" y1="1">
-   <stop stop-color="#ff4000" offset="0"/>
-   <stop stop-color="#ffa200" offset=".905"/>
+  <linearGradient id="a" x1="106.5" x2="106.5" y1="22.88" y2="1.616" gradientTransform="matrix(-.2628 0 0 1.152 49.66 17.39)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#033bda" offset="0"/>
+   <stop stop-color="#0b81fc" offset="1"/>
   </linearGradient>
   <linearGradient id="b" x2="0" y2="1">
    <stop stop-color="#01ff01" offset="0"/>
    <stop stop-color="#1b8b00" offset="1"/>
   </linearGradient>
-  <linearGradient id="a" x2="0" y1="1">
-   <stop stop-color="#033bda" offset="0"/>
-   <stop stop-color="#0b81fc" offset="1"/>
+  <linearGradient id="c" x1="35.43" x2="35.43" y1="25.53" y2="6.613" gradientTransform="matrix(-.2932 0 0 1.033 49.66 17.39)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#ff4000" offset="0"/>
+   <stop stop-color="#ffa200" offset=".905"/>
+  </linearGradient>
+  <linearGradient id="d" x1="4.284" x2="4.284" y1="33.63" y2="19.27" gradientTransform="matrix(-.3863 0 0 .7839 49.66 17.39)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#ff0001" offset="0"/>
+   <stop stop-color="#ec3dc4" offset="1"/>
+  </linearGradient>
+  <linearGradient id="f" x1="56.24" x2="56.24" y1="13.27" y2="29.66" gradientTransform="matrix(-.3408 0 0 .8886 49.66 17.39)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+  <linearGradient id="e" x2="0" y1="161.1" y2="182.4" gradientTransform="matrix(-1.656 0 0 .1829 49.66 17.39)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+  <linearGradient id="g" x1="1" x2="0" y2="1">
+   <stop stop-color="#ffe031" offset="0"/>
+   <stop stop-color="#fa0075" offset="1"/>
   </linearGradient>
  </defs>
- <path transform="translate(0) scale(1) translate(0) scale(1) translate(0 8e-4) scale(1)" d="M55.91 3.385q-2.114 0-3.594 1.49-1.48 1.493-1.48 3.623v34.37q.001 2.1 1.465 3.568 1.464 1.47 3.566 1.471 2.134 0 3.627-1.471 1.494-1.47 1.494-3.568V8.498q0-2.13-1.482-3.623-1.481-1.49-3.596-1.49" fill="url(#a)"/>
- <path transform="translate(0) scale(1) translate(0) scale(1) translate(0 8e-4) scale(1)" d="m39.9 21.43q-2.113 0-3.594 1.49-1.48 1.493-1.48 3.623v16.32q0 2.1 1.463 3.568 1.464 1.47 3.566 1.471 2.135 0 3.629-1.471 1.494-1.47 1.494-3.568v-16.32q0-2.13-1.482-3.623-1.482-1.49-3.596-1.49" fill="url(#b)"/>
- <path transform="translate(0) scale(1) translate(0) scale(1) translate(0 8e-4) scale(1)" d="M23.93 12.41q-2.104 0-3.576 1.492-1.473 1.492-1.473 3.621v25.34q.001 2.1 1.465 3.568 1.463 1.47 3.564 1.471 2.104 0 3.576-1.471 1.473-1.47 1.473-3.568v-25.34q0-2.13-1.463-3.621T23.93 12.41" fill="url(#c)"/>
- <path transform="translate(0) scale(1) translate(0) scale(1) translate(0 8e-4) scale(1)" d="M8.029 27.45q-2.091 0-3.557 1.49-1.464 1.493-1.465 3.623v10.3q0 2.1 1.445 3.568 1.444 1.47 3.559 1.471c2.115.001 2.607-.491 3.594-1.471q1.48-1.47 1.48-3.568v-10.3q0-2.13-1.482-3.623-1.482-1.49-3.574-1.49" fill="url(#d)"/>
- <path transform="translate(0) scale(1) translate(0) scale(1) translate(0 8e-4) scale(1)" d="M3.535 53.54q-1.485 0-2.51 1.014T0 57.06t1.025 2.52 2.51 1.029h56.85a3.56 3.56 0 0 0 2.543-1.016q1.067-1.015 1.068-2.506 0-1.491-1.068-2.52a3.54 3.54 0 0 0-2.543-1.027z" fill="url(#b)"/>
+ <path transform="translate(.00325 .0031) scale(1) translate(3e-4) scale(1)" d="m10.28 0c-3.996 0-7.24 3.244-7.24 7.24v49.22c0 3.996 3.244 7.537 7.24 7.537h21.72c1.598 0 2.894-1.298 2.894-2.896s-1.296-2.894-2.894-2.894h-18.82c-2.398 0-4.344-2.243-4.344-4.641v-43.43c0-2.398 1.946-4.342 4.344-4.342h17.71c0.7992 0 1.89 0.4727 2.438 1.055 0.1041 0.1108 0.2084 0.2232 0.3125 0.334 0.4722 0.5026 0.9743 0.9466 1.416 1.508l19.44 24.7c0.9641 1.034 2.987 0.714 3.863-0.1035 0.8767-0.8175 1.333-2.814 0.3691-3.848l-1.072-1.197-19.61-24.57-0.4961-0.5234c-0.2144-0.2259-0.4586-0.4458-0.7227-0.6582-1.768-1.423-4.525-2.494-6.611-2.494zm34.75 0c-1.598 0-2.896 1.298-2.896 2.896s1.298 2.896 2.896 2.896h5.789c2.398 0 4.344 1.944 4.344 4.342v5.793c0 1.598 1.298 2.894 2.896 2.894s2.894-1.296 2.894-2.894v-8.688c0-3.996-3.242-7.24-7.238-7.24zm13.03 45.18c-1.598 2.7e-5 -2.896 1.296-2.896 2.894v5.793c0 2.398-1.946 4.342-4.344 4.342h-5.789c-1.598 0-2.896 1.298-2.896 2.896s1.298 2.894 2.896 2.894h8.686c3.996-1.16e-4 7.238-3.242 7.238-7.238v-8.688c0-1.598-1.296-2.894-2.894-2.894z" fill="url(#g)"/>
+ <path transform="translate(.00325 .0031) scale(1)" d="m18.9 19.26q1.163 0 1.978 0.8199 0.8144 0.8216 0.8144 1.994v18.91q-5.5e-4 1.156-0.8062 1.963-0.8056 0.8089-1.962 0.8095-1.174 0-1.996-0.8095-0.8221-0.8089-0.8221-1.963v-18.91q0-1.172 0.8155-1.994 0.815-0.8199 1.979-0.8199" fill="url(#a)" stroke-width=".5503"/>
+ <path transform="translate(.00325 .0031) scale(1)" d="m27.71 29.19q1.163 0 1.978 0.8199 0.8144 0.8216 0.8144 1.994v8.981q0 1.156-0.8051 1.963-0.8056 0.8089-1.962 0.8095-1.175 0-1.997-0.8095-0.8221-0.8089-0.8221-1.963v-8.981q0-1.172 0.8155-1.994 0.8155-0.8199 1.979-0.8199" fill="url(#f)" stroke-width=".5503"/>
+ <path transform="translate(.00325 .0031) scale(1)" d="m36.5 24.22q1.158 0 1.968 0.821 0.8106 0.821 0.8106 1.993v13.94q-5.51e-4 1.156-0.8062 1.963-0.8051 0.8089-1.961 0.8095-1.158 0-1.968-0.8095-0.8106-0.8089-0.8106-1.963v-13.94q0-1.172 0.8051-1.993 0.8051-0.8205 1.962-0.821" fill="url(#c)" stroke-width=".5503"/>
+ <path transform="translate(.00325 .0031) scale(1)" d="m45.25 32.5q1.151 0 1.957 0.8199 0.8056 0.8216 0.8062 1.994v5.668q0 1.156-0.7952 1.963-0.7946 0.8089-1.958 0.8095c-1.164 5.5e-4 -1.435-0.2702-1.978-0.8095q-0.8144-0.8089-0.8144-1.963v-5.668q0-1.172 0.8155-1.994 0.8155-0.8199 1.967-0.8199" fill="url(#d)" stroke-width=".5503"/>
+ <path transform="translate(.00325 .0031) scale(1)" d="m47.72 46.86q0.8172 0 1.381 0.558t0.564 1.379-0.564 1.387-1.381 0.5662h-31.28a1.959 1.959 0 0 1-1.399-0.5591q-0.5871-0.5585-0.5877-1.379 0-0.8205 0.5877-1.387a1.948 1.948 0 0 1 1.399-0.5651z" fill="url(#e)" stroke-width=".5503"/>
 </svg>

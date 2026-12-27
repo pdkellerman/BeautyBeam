@@ -1,0 +1,14 @@
+<svg style="isolation:isolate" version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="b" x1="6.485" x2="41.59" y1="24.15" y2="24.15" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="d" x1="13.5" x2="36.08" y1="24.72" y2="24.72" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+ </defs>
+ <linearGradient id="a" transform="translate(-.000148 -.000129) scale(.3438) translate(-.404 -.555) scale(1.348)" x2=".907" y1=".5" y2=".92">
+  <stop stop-color="#00c4ff" offset="0"/>
+  <stop stop-color="#0072ff" offset=".839"/>
+ </linearGradient>
+ <g transform="translate(-.000148 -.000129) scale(.3438) translate(-.404 -.555) scale(1.348)">
+  <rect x="7.903" y="1.83" width="32.27" height="44.64" rx="10.95" ry="14.58" fill="#96b2ae" fill-opacity=".04" stroke="url(#b)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.836" style="paint-order:normal"/>
+  <path d="M15 29.25V36l7.5-7.5v11.25l11.25-5.824-7.5-9.176 7.5-8.859L22.5 9.75V21L15 13.5v6.75" fill="none" stroke="url(#d)" stroke-width="3"/>
+ </g>
+</svg>

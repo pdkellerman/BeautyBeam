@@ -1,0 +1,25 @@
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color: #0abdc6; } .ColorScheme-Highlight { color:#5294e2; }</style>
+  <linearGradient id="a" x1="1" x2="0" y1=".5" y2=".5">
+   <stop stop-color="#f00" offset="0"/>
+   <stop stop-color="#ff006e" offset="1"/>
+  </linearGradient>
+  <linearGradient id="d" y1=".5" y2=".5">
+   <stop stop-color="#0061ff" offset="0"/>
+   <stop stop-color="#60efff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" y1=".5" y2=".5">
+   <stop stop-color="#6ee8fe" offset="0"/>
+   <stop stop-color="#a3f0fe" offset="1"/>
+  </linearGradient>
+  <linearGradient id="c" y1=".5" y2=".5">
+   <stop stop-color="#95f" offset="0"/>
+   <stop stop-color="#9141ac" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(.00068 .008779) scale(.9998) matrix(4 0 0 4 .00012 .00032)" d="m1.141 12.91c0.03766 1.186 1.01 2.135 2.205 2.135s2.167-0.9489 2.205-2.135z" fill="url(#c)"/>
+ <path transform="translate(.00068 .008779) scale(.9998) matrix(4 0 0 4 .00012 .00032)" d="m1.139 0.9531c-0.6312 0-1.139 0.5075-1.139 1.139v0.5684h9.682c0.3492 0 0.668 0.1978 0.8242 0.5098l1.768 3.537c0.1168 0.2341-0.05307 0.5098-0.3144 0.5098h-11.96v1.709h14.6l-3.217-6.834c-0.2686-0.5712-0.5075-1.139-1.139-1.139zm-1.139 9.68v1.141c0 0.6312 0.5075 1.139 1.139 1.139h13.67c0.6312 0 1.407-0.5675 1.139-1.139l-0.5371-1.141z" fill="url(#d)"/>
+ <path transform="translate(.00068 .008779) scale(.9998) matrix(4 0 0 4 .00012 .00032)" d="m0 2.662v4.555h11.96c0.2614 0 0.4312-0.2756 0.3144-0.5098l-1.768-3.537c-0.1563-0.312-0.475-0.5078-0.8242-0.5078z" fill="url(#b)"/>
+ <path transform="translate(.00068 .008779) scale(.9998) matrix(4 0 0 4 .00012 .00032)" d="m0 8.926v1.709h15.41l-0.8047-1.709z" fill="url(#a)"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="a" y1="1">
+   <stop stop-color="#ff4000" offset="0"/>
+   <stop stop-color="#ffa200" offset="1"/>
+  </linearGradient>
+  <linearGradient id="c" x1="223.5" x2="342.2" y1="354.2" y2="383.2" gradientTransform="scale(1.048 .9542)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="b" x1="249.7" x2="121.6" y1="316.9" y2="271.5" gradientTransform="scale(.9378 1.066)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="d" x1="223" x2="234.3" y1="379.5" y2="338" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#ffa800" offset="0"/>
+   <stop stop-color="#fff737" offset="1"/>
+  </linearGradient>
+  <linearGradient id="e" y1="1">
+   <stop stop-color="#ff02c7" offset="0"/>
+   <stop stop-color="#ff007a" offset=".5"/>
+   <stop stop-color="#ff862f" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(.003111 .0041) scale(1) matrix(.2041 0 0 .2041 -20.16 -20.21)" d="m135.1 210.8-36.31 135.5 69.16 18.53 66.31-26.87z" fill="url(#b)"/>
+ <path transform="translate(.003111 .0041) scale(1) matrix(.2041 0 0 .2041 -20.16 -20.21)" d="m234.2 337.9-66.31 26.87 110.3 29.56z" fill="url(#d)"/>
+ <path transform="translate(.003111 .0041) scale(1) matrix(.2041 0 0 .2041 -20.16 -20.21)" d="m382.1 278-147.8 59.89 43.98 56.52 67.8 18.17z" fill="url(#c)"/>
+ <path transform="translate(.003111 .0041) scale(1) matrix(.2041 0 0 .2041 -20.16 -20.21)" d="m165 99-29.94 111.8 99.15 127.2 147.9-59.97 30.2-112.7zm65.38 113 69.55 18.64-18.64 69.55-69.55-18.64z" fill="url(#e)"/>
+ <title>Mocktail</title>
+</svg>

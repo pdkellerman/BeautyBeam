@@ -1,0 +1,7 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style type="text/css">.ColorScheme-Text { color:#dfdfdf; } .ColorScheme-Highlight { color:#4285f4; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }</style>
+ </defs>
+ <path class="ColorScheme-Text" transform="translate(-1.571 -1.571) scale(1.571)" d="m2 12h4m-4-8h4m-2 8v-8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+ <path class="ColorScheme-Text" transform="translate(-1.571 -1.571) scale(1.571)" d="m10 12h4m-4-4h4m-4-4h4m-4 8v-8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+</svg>

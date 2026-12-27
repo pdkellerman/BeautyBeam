@@ -1,0 +1,10 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#ebdbb2; } .ColorScheme-Highlight { color:#458588; }</style>
+  <linearGradient id="a" x1="5.007" x2="14.99" y1="4.806" y2="14.99" gradientTransform="scale(1 1)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fc0" offset="0"/>
+   <stop stop-color="#0cf" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-.000404 -.000438) scale(.9999) translate(-1.583 -1.582) scale(1.573)" d="m8 1.006c-1.794 0-3.587 0.6824-4.949 2.045-2.725 2.725-2.725 7.173 0 9.898s7.173 2.725 9.898 0 2.725-7.173 0-9.898c-1.362-1.362-3.156-2.045-4.949-2.045zm3.535 3.459c1.953 1.953 1.953 5.117 0 7.07s-5.117 1.953-7.07 0z" fill="url(#a)"/>
+</svg>
