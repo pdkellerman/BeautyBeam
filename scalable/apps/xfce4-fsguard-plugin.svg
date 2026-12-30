@@ -1,1 +1,17 @@
-harddisk.svg
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text {
+        color:#808080;
+      }</style>
+  <linearGradient id="a" x1="1" x2="0" y2="1">
+   <stop stop-color="#ff76fd" offset="0"/>
+   <stop stop-color="#ff0380" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" x1="1" x2="0" y2="1">
+   <stop stop-color="#79ffff" offset="0"/>
+   <stop stop-color="#0ff" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(0) scale(4)" d="m4 0c-1.644 0-3 1.356-3 3v10c0 1.644 1.356 3 3 3h8c1.644 0 3-1.356 3-3v-10c0-1.644-1.356-3-3-3zm0 2h8c0.5703 0 1 0.4297 1 1v9c0 0.5703-0.4297 1-1 1h-8c-0.5547 0-1-0.4453-1-1v-9c0-0.5547 0.4453-1 1-1z" fill="url(#a)"/>
+ <path transform="translate(0) scale(4)" d="m8 3c-2.211 0-4 1.789-4 4v4h4c2.5 0 4-1.789 4-4s-1.789-4-4-4zm0 2c1.106 0 2 0.8945 2 2s-0.8945 2-2 2-2-0.8945-2-2 0.8945-2 2-2z" fill="url(#b)"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x1="1" x2="0" y2="1">
+   <stop stop-color="#00d2ff" offset="0"/>
+   <stop stop-color="#0006ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" x1="1" x2="0" y1="1">
+   <stop stop-color="#00ffe0" offset="0"/>
+   <stop stop-color="#19ffff" offset=".5"/>
+   <stop stop-color="#00ff85" offset="1"/>
+  </linearGradient>
+  <linearGradient id="c" y2="1">
+   <stop stop-color="#dc18fc" offset="0"/>
+   <stop stop-color="#8e1eff" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(0) scale(1) translate(-3.2 -3.2) scale(3.2)" d="m6 5-4 3v5l3 5 4 2h4l4-4z" fill="url(#c)"/>
+ <path transform="translate(0) scale(1) matrix(3.2 0 0 3.2 -3.2 -3.2)" d="m13 2a7 7 0 0 0-7 7 7 7 0 0 0 7 7 7 7 0 0 0 7-7 7 7 0 0 0-7-7z" fill="url(#a)"/>
+ <path transform="translate(0) scale(1) matrix(3.2 0 0 3.2 -3.2 -3.2)" d="m11 1c-5.523 0-10 4.477-10 10s4.477 10 10 10 10-4.477 10-10c-0.004525-1.37-0.2904-2.724-0.8398-3.978-0.05379-0.006311-0.1032-0.02148-0.1602-0.02148-2 0-2 1-2 1s-1 7-3 9-7 3-10 0-3-7-1-9 10-4 10-4 1 0 1-2c0-0.06177-0.0181-0.1158-0.02734-0.1738-1.254-0.544-2.606-0.8252-3.973-0.8262z" fill="url(#b)"/>
+</svg>

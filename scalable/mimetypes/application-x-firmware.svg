@@ -1,0 +1,27 @@
+<svg style="isolation:isolate" version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <linearGradient id="a" transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" x2="1" y1=".5" y2=".5" gradientTransform="matrix(0 45.91 -48 0 48 1.043)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#11998e" offset="0"/>
+  <stop stop-color="#38ef7d" offset=".991"/>
+ </linearGradient>
+ <path transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" d="M47.93 35.48a2 2 0 0 0 .073-.546V6.514a5.47 5.47 0 0 0-5.466-5.466h-20.77a2.187 2.187 0 0 0 0 4.373h18.58c1.81 0 3.279 1.47 3.279 3.28v26.24a2 2 0 0 0 .074.546 2 2 0 0 0-.074.547v3.279c0 1.81-1.469 3.28-3.279 3.28h-3.28a2.188 2.188 0 0 0 0 4.373h5.466a5.47 5.47 0 0 0 5.466-5.466v-5.466q0-.286-.073-.547zM4.38 11.98a2.187 2.187 0 0 1-4.373 0V6.514a5.47 5.47 0 0 1 5.466-5.466h5.466a2.188 2.188 0 0 1 0 4.373h-3.28a3.28 3.28 0 0 0-3.279 3.28zm20.77 30.61a2.187 2.187 0 0 1 0 4.373H5.47a5.47 5.47 0 0 1-5.466-5.466v-19.68c0-1.207.98-2.187 2.186-2.187 1.207 0 2.187.98 2.187 2.187v17.49c0 1.81 1.469 3.28 3.279 3.28h17.49z" fill="url(#a)" fill-rule="evenodd"/>
+ <linearGradient id="b" transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" x1=".031" x2=".958" y1=".109" y2=".975" gradientTransform="matrix(36 0 0 30 6 9)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#a5f86a" offset="0"/>
+  <stop stop-color="#2fce92" offset=".979"/>
+ </linearGradient>
+ <path transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" d="M19 9v7h2V9zm4 0v7h2V9zm4 0v7h2V9zm13 4v6h-8v2h9c1 0 1-1 1-1v-7M7 13v2h2v5s0 1 1 1h6v-2h-5v-5c0-1-1-1-1-1zm0 10v2h9v-2zm25 0v2h9v-2zM7 27c-1 0-1 1-1 1v7h2v-6h8v-2zm25 0v2h5v5c0 1 1 1 1 1h3v-2h-2v-5s0-1-1-1zm-13 5v7h2v-7zm4 0v7h2v-7zm4 0v7h2v-7z" fill="url(#b)"/>
+ <linearGradient id="c" transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" x2="1" y1=".5" y2=".5" gradientTransform="matrix(22 0 0 22 13 13)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#f7f206" offset="0"/>
+  <stop stop-color="#ffbb24" offset=".983"/>
+ </linearGradient>
+ <path transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" d="m19 13v5h2v-5zm4 0v5h2v-5zm4 0v5h2v-5zm-14 6v2h5v-2zm17 0v2h5v-2zm-17 4v2h5v-2zm17 0v2h5v-2zm-17 4v2h5v-2zm17 0v2h5v-2zm-11 3v5h2v-5zm4 0v5h2v-5zm4 0v5h2v-5z" fill="url(#c)"/>
+ <linearGradient id="d" transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" x1=".994" x2="0" y1=".48" y2=".452" gradientTransform="matrix(14 0 0 14 17 17)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#11998e" offset="0"/>
+  <stop stop-color="#38ef7d" offset=".991"/>
+ </linearGradient>
+ <path transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" d="M17 17h14v14H17z" fill="url(#d)"/>
+ <linearGradient id="e" transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" x2="1" y1=".5" y2=".5" gradientTransform="matrix(36 0 0 24 6 12)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#f7f206" offset="0"/>
+  <stop stop-color="#ffbb24" offset=".978"/>
+ </linearGradient>
+ <path transform="translate(-.000332 2e-5) scale(1) translate(-.005 -.01) scale(1.333)" d="M40 13a1 1 0 1 1 2 0 1 1 0 0 1-2 0m0 21a1 1 0 1 1 2 0 1 1 0 0 1-2 0M6 14a1 1 0 1 1 2 0 1 1 0 0 1-2 0m0 21a1 1 0 1 1 2 0 1 1 0 0 1-2 0" fill="url(#e)" fill-rule="evenodd"/>
+</svg>

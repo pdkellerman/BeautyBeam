@@ -1,0 +1,16 @@
+<svg fill="none" version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="a" x1="8" x2="8" y1="15" y2="1" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#02aa93" offset="0"/>
+   <stop stop-color="#67ff80" offset="1"/>
+  </linearGradient>
+  <linearGradient id="c" x1="8" x2="8" y1="12.48" y2="3.52" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#02aa93" offset="0"/>
+   <stop stop-color="#67ff80" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" x1="8" x2="8" y1="12.48" y2="3.52" gradientTransform="matrix(4.571,0,0,4.571,-4.571,-4.571)" gradientUnits="userSpaceOnUse" xlink:href="#c"/>
+ </defs>
+ <path transform="translate(.000791) scale(.3438) translate(-4.571 -4.571) scale(4.571)" d="M6.88 1a.84.84 0 1 0 0 1.68A3.92 3.92 0 0 1 10.8 6.6a.84.84 0 1 0 1.68 0A5.6 5.6 0 0 0 6.88 1zM4.36 8.561a.84.84 0 0 0-.84.84 5.6 5.6 0 0 0 5.6 5.6.84.84 0 1 0 0-1.68A3.92 3.92 0 0 1 5.2 9.4a.84.84 0 0 0-.84-.84z" fill="url(#a)"/>
+ <path transform="translate(.000791) scale(.3438)" d="m0 37.12a25.6 25.6 0 0 1 25.6-25.6 3.84 3.84 0 1 1 0 7.679 17.92 17.92 0 0 0-17.91 17.92 3.84 3.84 0 0 1-7.679 0z" fill="url(#b)" stroke-width="4.571"/>
+ <path transform="translate(.000791) scale(.3438)" d="m56.31 26.88a3.84 3.84 0 0 1 7.679 0 25.6 25.6 0 0 1-25.6 25.6 3.84 3.84 0 1 1 0-7.679 17.92 17.92 0 0 0 17.92-17.92z" fill="url(#b)" stroke-width="4.571"/>
+</svg>

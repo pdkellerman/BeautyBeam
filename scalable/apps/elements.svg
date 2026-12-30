@@ -1,0 +1,12 @@
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#ebdbb2; } .ColorScheme-Highlight { color:#458588; }</style>
+  <linearGradient id="a" x2="0" y1="1">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-.000345 -.000345) scale(1) translate(5.777 5.777) scale(.8195)" d="m1.828-7.049c-4.851 0-8.877 4.026-8.877 8.877v60.34c0 4.851 4.026 8.877 8.877 8.877h60.34c4.851 0 8.877-4.026 8.877-8.877v-60.34c0-4.851-4.026-8.877-8.877-8.877zm0 7.699h60.34c0.72 0 1.178 0.4578 1.178 1.178v60.34c0 0.72-0.4578 1.178-1.178 1.178h-60.34c-0.72 0-1.178-0.4578-1.178-1.178v-60.34c0-0.72 0.4578-1.178 1.178-1.178z" fill="url(#a)"/>
+ <path transform="translate(-.000345 -.000345) scale(1) translate(5.777 5.777) scale(.8195)" d="m4.525 22.86v36.57h9.178v-13.71h13.68v13.71h9.141v-36.57h-9.141v13.71h-13.76v-13.71z" fill="url(#a)"/>
+ <path transform="translate(-.000345 -.000345) scale(1) translate(5.777 5.777) scale(.8195)" d="m54.85 4.57v4.572h-4.57v4.57h4.57v13.71h4.572v-22.86z" fill="url(#a)"/>
+</svg>

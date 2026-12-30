@@ -1,0 +1,6 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#ebdbb2; } .ColorScheme-Highlight { color:#458588; } .ColorScheme-NeutralText { color:#fe8019; } .ColorScheme-PositiveText { color:#689d6a; } .ColorScheme-NegativeText { color:#fb4934; }</style>
+ </defs>
+ <path transform="translate(-.003024 -.00056) scale(.9998) translate(-.0011 .002612) scale(1.375)" d="m15.69 1-4.73 5.025 1.67 0.9766 3.367-5.725zm-12.32 2.998-3.367 3.004 3.5-0.5059 1.031 5.504h10.27l-1.326-3.314-1.686-1.178-4.422 3.49-2.734-6.522zm5.896 2-2.728 1.004 1.041 2.523 3.369-2.523zm-8.426 7.002c-0.4633 0-0.8359 0.3729-0.8359 0.8359v0.3281c0 0.463 0.3726 0.8359 0.8359 0.8359h14.33c0.463 0 0.8359-0.3749 0.8359-0.8379v-0.3262c0-0.463-0.3749-0.7949-0.8359-0.8359h-1.164z" fill="#0ff"/>
+</svg>

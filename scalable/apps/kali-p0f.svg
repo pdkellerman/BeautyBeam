@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="a" x2="0" y1="1"><stop offset="0" stop-color="#248efe"/><stop offset=".92" stop-color="#1df4ff"/></linearGradient></defs><path fill="url(#a)" d="M48 16c-2.216 0-4 1.784-4 4v16c0 2.216 1.784 4 4 4s4-1.784 4-4V20c0-2.216-1.784-4-4-4" transform="translate(1.203 1.199)scale(.96233)"/><path fill="url(#a)" d="M32 16c-2.216 0-4 1.784-4 4v16c0 2.216 1.784 4 4 4s4-1.784 4-4V20c0-2.216-1.784-4-4-4" transform="translate(1.203 1.199)scale(.96233)"/><path fill="url(#a)" d="M16 16c-2.216 0-4 1.784-4 4v16c0 2.216 1.784 4 4 4s4-1.784 4-4V20c0-2.216-1.784-4-4-4" transform="translate(1.203 1.199)scale(.96233)"/><path fill="url(#a)" d="M12 2.75C4.681 2.75-1.25 8.681-1.25 16v24c0 6.97 5.398 12.62 12.23 13.15.59 4.538 4.321 8.104 9.018 8.104h24c4.696 0 8.428-3.566 9.018-8.104 6.834-.528 12.23-6.176 12.23-13.15V16c0-7.319-5.931-13.25-13.25-13.25h-40zm0 6.5h40A6.71 6.71 0 0 1 58.75 16v24A6.71 6.71 0 0 1 52 46.75 5.25 5.25 135 0 0 46.75 52 2.717 2.717 0 0 1 44 54.75H20A2.717 2.717 0 0 1 17.25 52 5.25 5.25 45 0 0 12 46.75 6.71 6.71 0 0 1 5.25 40V16A6.71 6.71 0 0 1 12 9.25" transform="translate(1.203 1.199)scale(.96233)"/></svg>
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x2="0" y1="1">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset=".92"/>
+  </linearGradient>
+  <linearGradient id="b" x2="0" y1="1">
+   <stop stop-color="#ffa800" offset="0"/>
+   <stop stop-color="#fff737" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(0) scale(1) translate(-3.7e-5 -2e-5) scale(1) translate(-8.8e-5 4e-5) scale(1) translate(1.203 1.199) scale(.9623)" d="M48 16c-2.216 0-4 1.784-4 4v16c0 2.216 1.784 4 4 4s4-1.784 4-4V20c0-2.216-1.784-4-4-4" fill="url(#b)"/>
+ <path transform="translate(0) scale(1) translate(-3.7e-5 -2e-5) scale(1) translate(-8.8e-5 4e-5) scale(1) translate(1.203 1.199) scale(.9623)" d="M32 16c-2.216 0-4 1.784-4 4v16c0 2.216 1.784 4 4 4s4-1.784 4-4V20c0-2.216-1.784-4-4-4" fill="url(#b)"/>
+ <path transform="translate(0) scale(1) translate(-3.7e-5 -2e-5) scale(1) translate(-8.8e-5 4e-5) scale(1) translate(1.203 1.199) scale(.9623)" d="M16 16c-2.216 0-4 1.784-4 4v16c0 2.216 1.784 4 4 4s4-1.784 4-4V20c0-2.216-1.784-4-4-4" fill="url(#b)"/>
+ <path transform="translate(0) scale(1) translate(-3.7e-5 -2e-5) scale(1) translate(-8.8e-5 4e-5) scale(1) matrix(.9623 0 0 .9623 1.203 1.199)" d="m12 2.75c-7.319 0-13.25 5.931-13.25 13.25v24c0 6.97 5.398 12.62 12.23 13.15 0.59 4.538 4.321 8.104 9.018 8.104h24c4.696 0 8.428-3.566 9.018-8.104 6.834-0.528 12.23-6.176 12.23-13.15v-24c0-7.319-5.931-13.25-13.25-13.25h-40zm0 6.5h40a6.71 6.71 0 0 1 6.75 6.75v24a6.71 6.71 0 0 1-6.75 6.75 5.25 5.25 135 0 0-5.25 5.25 2.717 2.717 0 0 1-2.75 2.75h-24a2.717 2.717 0 0 1-2.75-2.75 5.25 5.25 45 0 0-5.25-5.25 6.71 6.71 0 0 1-6.75-6.75v-24a6.71 6.71 0 0 1 6.75-6.75" fill="url(#a)"/>
+</svg>

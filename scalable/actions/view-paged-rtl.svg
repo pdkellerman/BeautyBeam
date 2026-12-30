@@ -1,0 +1,21 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="a" y2="1">
+   <stop stop-color="#5433ff" offset="0"/>
+   <stop stop-color="#20bdff" offset=".5"/>
+   <stop stop-color="#a5fecb" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" y1="1">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="d" x1="3.536" x2="6.364" y1="8.485" y2="5.657" gradientTransform="matrix(-1.945 0 0 .9723 22.69 0)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+  <linearGradient id="c" x1="5.222" x2="16.71" y1="3.83" y2="15.32" gradientTransform="matrix(-1.316 0 0 1.436 22.69 0)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="f" x1="1.041" x2="13.53" y2="12.49" gradientTransform="matrix(-1.321 0 0 1.431 22.69 0)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="e" x1="3.536" x2="6.364" y1="12.73" y2="9.899" gradientTransform="matrix(-1.945 0 0 .9723 22.69 0)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+ </defs>
+ <path transform="translate(0) scale(1)" d="m15.12 5.5c0.3813 0 0.6875 0.3062 0.6875 0.6875v1.375c0 0.3813-0.3062 0.6875-0.6875 0.6875h-4.125c-0.3813 0-0.6875-0.3062-0.6875-0.6875v-1.375c0-0.3813 0.3062-0.6875 0.6875-0.6875z" fill="url(#d)" stroke-width="1.375"/>
+ <path transform="translate(0) scale(1)" d="m2.062 5.5c0.7574 0 1.375 0.6176 1.375 1.375v11c0 0.7574 0.6176 1.375 1.375 1.375h9.625c0.7574 0 1.375 0.6176 1.375 1.375s-0.6176 1.375-1.375 1.375h-9.625c-2.277 0-4.125-1.848-4.125-4.125v-11c0-0.7574 0.6176-1.375 1.375-1.375z" fill="url(#c)" stroke-width="1.375"/>
+ <path transform="translate(0) scale(1)" d="m17.19 0c2.26 0 4.125 1.864 4.125 4.125v9.625c0 2.26-1.864 4.125-4.125 4.125h-8.25c-2.26 0-4.125-1.864-4.125-4.125v-9.625c0-2.26 1.864-4.125 4.125-4.125zm0 2.75h-8.25c-0.7842 0-1.375 0.5908-1.375 1.375v9.625c0 0.7842 0.5908 1.375 1.375 1.375h8.25c0.7842 0 1.375-0.5908 1.375-1.375v-9.625c0-0.7842-0.5908-1.375-1.375-1.375z" fill="url(#f)" stroke-width="1.375"/>
+ <path transform="translate(0) scale(1)" d="m15.12 9.625c0.3813 0 0.6875 0.3062 0.6875 0.6875v1.375c0 0.3813-0.3062 0.6875-0.6875 0.6875h-4.125c-0.3813 0-0.6875-0.3062-0.6875-0.6875v-1.375c0-0.3813 0.3062-0.6875 0.6875-0.6875z" fill="url(#e)" stroke-width="1.375"/>
+</svg>

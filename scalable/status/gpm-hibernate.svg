@@ -1,0 +1,16 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#dfdfdf; } .ColorScheme-Highlight { color:#4285f4; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }</style>
+  <linearGradient id="b" x1="1" x2="0" y1=".5" y2=".5">
+   <stop stop-color="#7fff00" offset="0"/>
+   <stop stop-color="#0ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="a" y1="1">
+   <stop stop-color="#1d61ff" offset="0"/>
+   <stop stop-color="#f0f" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(.000465 -.002194) scale(1) translate(-0 -.001147) scale(1) matrix(1.398 0 0 1.398 -.1857 .5107)" d="m11.37 5.234c-0.571-8e-3 -0.571 0.8518 0 0.8438h0.8926l-1.246 1.875c-0.187 0.281 0.01552 0.6563 0.3535 0.6543h1.682c0.571 9e-3 0.571-0.8498 0-0.8418h-0.8965l1.246-1.875c0.187-0.28-0.01261-0.6562-0.3496-0.6562z" fill="url(#a)"/>
+ <path transform="translate(.000465 -.002194) scale(1) translate(-0 -.001147) scale(1) matrix(1.398 0 0 1.398 -.1857 .5107)" d="m5.879 5.234c-1.142-0.016-1.142 1.704 0 1.688h1.617l-2.277 2.846c-0.442 0.553-0.04784 1.371 0.6602 1.371h3.375c1.142 0.016 1.142-1.704 0-1.688h-1.617l2.277-2.846c0.442-0.552 0.04784-1.371-0.6602-1.371z" fill="url(#a)"/>
+ <path transform="translate(.000465 -.002194) scale(1) translate(-0 -.001147) scale(1) matrix(1.398 0 0 1.398 -.1857 .5107)" d="m1.116 0.1251c-1.303 0-1.303 0.9752 0 0.9752h0.9835v3.943h-1.967v2.949h1.967v0.9822h-1.967v2.951h1.967v1.967c0 1.303 0.9137 1.322 0.9137 0.01816v-12.78c0-0.983-0.9849-0.9849-0.9849-0.9849zm2.762 2.949v1.109h10.74v9.739h-7.676v-1.968h-3.067v0.9528h2.154v1.967h8.268c0.415 0 0.8129-0.1638 1.106-0.4568 0.293-0.294 0.4596-0.6919 0.4596-1.106v-8.67c0-0.865-0.7015-1.566-1.566-1.566z" fill="url(#b)"/>
+</svg>

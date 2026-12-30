@@ -1,0 +1,12 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x1=".489" x2=".489" y1="1.889" y2="63.53" gradientTransform="matrix(.1947 0 0 -.1864 1.905 13.8)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#d800bd" offset="0"/>
+   <stop stop-color="#f92d7a" offset=".408"/>
+   <stop stop-color="#ff4a52" offset=".59"/>
+   <stop stop-color="#ffb243" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-6.9e-5 -.000183) scale(.3437) translate(-8.525 -9.947) scale(5.065)" d="M8.05 12.8a.9.9 0 0 0-.9.9.9.9 0 0 0 .9.9.9.9 0 0 0 .9-.9.9.9 0 0 0-.9-.9" fill="#0ff" style="-inkscape-stroke:none;font-variation-settings:normal"/>
+ <path transform="translate(-6.9e-5 -.000183) scale(.3437) matrix(5.065 0 0 5.065 -8.525 -9.947)" d="m5.487 13.45a1.1 1.1 0 0 1-0.716-0.24 1.124 1.124 0 0 1-0.182-1.574l2.529-3.19c0.22-0.28 0.551-0.425 0.882-0.425s0.661 0.145 0.882 0.424l2.529 3.191c0.382 0.482 0.3 1.191-0.182 1.573-0.481 0.383-1.191 0.3-1.572-0.181l-1.657-2.09-1.656 2.09a1.12 1.12 0 0 1-0.857 0.422m7.096-2.895q-0.068 0-0.134-0.01a1.4 1.4 0 0 1-0.933-0.515l-3.516-4.437-3.515 4.434c-0.477 0.6-1.358 0.702-1.958 0.226a1.4 1.4 0 0 1-0.227-1.957l4.602-5.805a1.39 1.39 0 0 1 1.098-0.527 1.39 1.39 0 0 1 1.098 0.527l4.603 5.805a1.4 1.4 0 0 1-0.226 1.959 1.4 1.4 0 0 1-0.892 0.3" fill="url(#a)"/>
+</svg>

@@ -1,1 +1,24 @@
-configure.svg
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="a" y2="1">
+   <stop stop-color="#00f4ff" offset="0"/>
+   <stop stop-color="#0037dc" offset="1"/>
+  </linearGradient>
+  <linearGradient id="c" x1="95.71" x2="111.8" y1="6.082" y2="22.18" gradientTransform="matrix(0 .6627 3.314 0 -14.83 -15.42)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="h" x1="63.51" x2="79.61" y1="6.082" y2="22.18" gradientTransform="matrix(0 .6627 3.314 0 -14.83 -15.42)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="g" x1="31.31" x2="47.41" y1="6.082" y2="22.18" gradientTransform="matrix(0 .6627 3.314 0 -14.83 -15.42)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <linearGradient id="b" x1="1" x2="0" y2="1">
+   <stop stop-color="#f0f" offset="0"/>
+   <stop stop-color="#ff0080" offset="1"/>
+  </linearGradient>
+  <linearGradient id="f" x1="44.61" x2="30.12" y1="2.86" y2="18.51" gradientTransform="matrix(-1 0 0 1 64.01 0)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+  <linearGradient id="e" x1="27.77" x2="14.25" y1="23.51" y2="39.98" gradientTransform="matrix(-1 0 0 1 64.01 0)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+  <linearGradient id="d" x1="38.6" x2="25.16" y1="44.96" y2="61.51" gradientTransform="matrix(-1 0 0 1 64.01 0)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
+ </defs>
+ <path transform="translate(-.00188 -6.5e-5) scale(1) translate(.000137 6.5e-5) scale(.3437)" d="m5.327 53.34c0-2.955 1.986-5.335 4.448-5.335h44.46c2.463 0 4.448 2.38 4.448 5.335s-1.986 5.335-4.448 5.335h-44.46c-2.463 0-4.448-2.38-4.448-5.335" fill="url(#c)" stroke-width="1.482"/>
+ <path transform="translate(-.00188 -6.5e-5) scale(1) translate(.000137 6.5e-5) scale(.3437)" d="m5.327 32c0-2.955 1.986-5.335 4.448-5.335h44.46c2.463 0 4.448 2.38 4.448 5.335s-1.986 5.335-4.448 5.335h-44.46c-2.463 0-4.448-2.38-4.448-5.335" fill="url(#h)" stroke-width="1.482"/>
+ <path transform="translate(-.00188 -6.5e-5) scale(1) translate(.000137 6.5e-5) scale(.3437)" d="m5.327 10.66c0-2.955 1.986-5.335 4.448-5.335h44.46c2.463 0 4.448 2.38 4.448 5.335s-1.986 5.335-4.448 5.335h-44.46c-2.463 0-4.448-2.38-4.448-5.335" fill="url(#g)" stroke-width="1.482"/>
+ <path transform="translate(-.00188 -6.5e-5) scale(1) translate(.000137 6.5e-5) scale(.3437)" d="m16 10.66a10.66 10.66 0 0 1 10.66-10.66 10.66 10.66 0 0 1 10.66 10.66 10.66 10.66 0 0 1-10.66 10.66 10.66 10.66 0 0 1-10.66-10.66" fill="url(#f)" stroke-width="1.482"/>
+ <path transform="translate(-.00188 -6.5e-5) scale(1) translate(.000137 6.5e-5) scale(.3437)" d="m32.01 32a10.66 10.66 0 0 1 10.66-10.66 10.66 10.66 0 0 1 10.66 10.66 10.66 10.66 0 0 1-10.66 10.66 10.66 10.66 0 0 1-10.66-10.66" fill="url(#e)" stroke-width="1.482"/>
+ <path transform="translate(-.00188 -6.5e-5) scale(1) translate(.000137 6.5e-5) scale(.3437)" d="m21.33 53.34a10.66 10.66 0 0 1 10.66-10.66 10.66 10.66 0 0 1 10.66 10.66 10.66 10.66 0 0 1-10.66 10.66 10.66 10.66 0 0 1-10.66-10.66" fill="url(#d)" stroke-width="1.482"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="b" x2="0" y1="3.368" y2="16.84" gradientTransform="matrix(0 -.8155 1.223 0 .01184 21.99)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="a" x1="13.47" x2="13.47" y1="14.59" y2="1.123" gradientTransform="matrix(0 -.8155 1.223 0 .01184 21.99)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#ff930f" offset="0"/>
+   <stop stop-color="#fff95b" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-2e-5 -4e-6) scale(1)" d="m1.385 5.505a1.367 1.367 0 0 0 0.4024 0.971l4.12 4.12a1.373 1.373 0 1 0 1.942-1.942l-1.776-1.776h10.42a1.373 1.373 0 1 0 0-2.747h-10.42l1.776-1.776a1.373 1.373 0 1 0-1.942-1.942l-4.12 4.12a1.373 1.373 0 0 0-0.4024 0.971z" fill="url(#a)" stroke-width=".3434"/>
+ <path transform="translate(-2e-5 -4e-6) scale(1)" d="m4.132 16.49a1.373 1.373 0 0 0 1.373 1.373h10.42l-1.776 1.776a1.373 1.373 0 1 0 1.942 1.942l4.12-4.12a1.371 1.371 0 0 0 0-1.943l-4.12-4.12a1.373 1.373 0 1 0-1.942 1.942l1.776 1.776h-10.42a1.373 1.373 0 0 0-1.373 1.373z" fill="url(#b)" stroke-width=".3434"/>
+</svg>

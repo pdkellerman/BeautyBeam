@@ -1,0 +1,17 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#dfdfdf; } .ColorScheme-Highlight { color:#4285f4; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }</style>
+  <linearGradient id="a" x2="0" y2="1">
+   <stop stop-color="#00f4ff" offset="0"/>
+   <stop stop-color="#0037dc" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1) matrix(1.571 0 0 1.571 -1.573 -1.571)" d="m2.005 12.99c-0.554 0-1.002 0.449-1.002 1.002 0 0.554 0.448 1.005 1.002 1.005 0.552 0 1.002-0.4504 1.002-1.005 0-0.553-0.45-1.002-1.002-1.002z" fill="url(#a)"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1) matrix(1.571 0 0 1.571 -1.573 -1.571)" d="m3.905 11.29v2.707c0 0.552 0.4463 0.9996 0.9983 0.9996 0.551 0 0.9996-0.4476 0.9996-0.9996v-2.707z" fill="url(#a)"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1) matrix(1.571 0 0 1.571 -1.573 -1.571)" d="m7.002 11.29v2.707c0 0.552 0.4451 0.9996 0.9971 0.9996 0.551 0 1.001-0.4476 1.001-0.9996v-2.707z" fill="url(#a)"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1) matrix(1.571 0 0 1.571 -1.573 -1.571)" d="m11.12 3.58c-0.553 0-1.001 0.4496-1.001 1.001v1.441h2v-1.441c-1e-6 -0.551-0.4486-1.001-0.9996-1.001zm-1.001 7.714v2.707c-1e-6 0.552 0.4476 0.9996 1.001 0.9996 0.551 0 0.9996-0.4476 0.9996-0.9996v-2.707z" fill="url(#a)"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1) matrix(1.571 0 0 1.571 -1.573 -1.571)" d="m14 1c-0.552 0-0.9983 0.4476-0.9983 0.9996v4.022h0.08951c0.757 0 1.441 0.3364 1.908 0.8665v-4.888c4e-6 -0.552-0.4486-0.9996-0.9996-0.9996zm0.9996 9.427c-0.4677 0.5301-1.151 0.8665-1.908 0.8665h-0.08951v2.705c0 0.552 0.4463 0.9996 0.9983 0.9996 0.551 0 0.9996-0.4476 0.9996-0.9996z" fill="url(#a)"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1)" d="m18.85 8.889c-1.744 0-3.142 1.398-3.142 3.142s1.398 3.142 3.142 3.142 3.142-1.398 3.142-3.142-1.398-3.142-3.142-3.142z" fill="#0f0" stroke-width="1.571"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1)" d="m11 8.889c-1.744 0-3.142 1.398-3.142 3.142s1.398 3.142 3.142 3.142 3.142-1.398 3.142-3.142-1.398-3.142-3.142-3.142z" fill="#fdff00" stroke-width="1.571"/>
+ <path transform="translate(.001279) scale(1) translate(.000171) scale(1)" d="m3.142 8.889c-1.744 0-3.142 1.398-3.142 3.142s1.398 3.142 3.142 3.142 3.142-1.398 3.142-3.142-1.398-3.142-3.142-3.142z" fill="#FF8000" stroke-width="1.571"/>
+</svg>

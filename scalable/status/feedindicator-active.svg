@@ -1,0 +1,12 @@
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style>.ColorScheme-Text { color:#ebdbb2; } .ColorScheme-Highlight { color:#458588; } .ColorScheme-NeutralText { color:#fe8019; } .ColorScheme-PositiveText { color:#689d6a; } .ColorScheme-NegativeText { color:#fb4934; }</style>
+  <linearGradient id="a" x2="0" y1="1">
+   <stop stop-color="#ff4000" offset="0"/>
+   <stop stop-color="#ffa200" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(0) scale(1) translate(-1.571 -1.571) scale(1.571)" d="m8 1a7 7 0 0 0-7 7 7 7 0 0 0 7 7 7 7 0 0 0 7-7h-2a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 3a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4h-2a2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2z" fill="url(#a)" opacity=".3"/>
+ <path transform="translate(0) scale(1) translate(-1.571 -1.571) scale(1.571)" d="m8 7a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1z" fill="url(#a)"/>
+ <path transform="translate(0) scale(1) translate(-1.571 -1.571) scale(1.571)" d="m8 1v2a5 5 0 0 1 5 5h2a7 7 0 0 0-7-7zm0 3v2a2 2 0 0 1 2 2h2a4 4 0 0 0-4-4z" fill="url(#a)"/>
+</svg>

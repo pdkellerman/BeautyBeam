@@ -1,1 +1,15 @@
-brackets.svg
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="a" x1="1" x2="0" y2="1">
+   <stop stop-color="#ffab00" offset="0"/>
+   <stop stop-color="#ff4b2b" offset=".5"/>
+   <stop stop-color="#ff004c" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" x2="0" y1="1">
+   <stop stop-color="#ff930f" offset="0"/>
+   <stop stop-color="#fff95b" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(-.001 -.001) scale(.9999) matrix(1.143 0 0 1.143 -4.571 -4.571)" d="m17 4c-7.203 0-13 5.799-13 13v30c0 7.203 5.799 13 13 13h30c7.203 0 13-5.799 13-13v-30c0-7.203-5.799-13-13-13zm-2e-3 7h30c3.324 0 6 2.676 6 6v30c0 3.324-2.676 6-6 6h-30c-3.324 0-6-2.676-6-6v-30c0-3.324 2.676-6 6-6z" fill="url(#a)"/>
+ <path transform="translate(-.001 -.001) scale(.9999) translate(-4.571 -4.571) scale(1.143)" d="m18 18v28h12.73v-6.364h-6.364v-15.27h6.364v-6.363h-6.505zm15.27 0v6.364h6.364v15.27h-6.364v6.363h12.73v-28z" fill="url(#b)"/>
+</svg>

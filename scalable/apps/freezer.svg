@@ -1,0 +1,41 @@
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="f" x1="1" x2="0" y2="1">
+   <stop stop-color="#0f6" offset="0"/>
+   <stop stop-color="#0a4" offset="1"/>
+  </linearGradient>
+  <linearGradient id="e" y1="1">
+   <stop stop-color="#248efe" offset="0"/>
+   <stop stop-color="#1df4ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="g" x1="1" x2="0" y2="1">
+   <stop stop-color="#c900ff" offset="0"/>
+   <stop stop-color="#6440ff" offset="1"/>
+  </linearGradient>
+  <linearGradient id="d" x1="1" x2="0" y2="1">
+   <stop stop-color="#f0f" offset="0"/>
+   <stop stop-color="#ff0080" offset="1"/>
+  </linearGradient>
+  <linearGradient id="c" y1="1">
+   <stop stop-color="#ff930f" offset="0"/>
+   <stop stop-color="#fff95b" offset="1"/>
+  </linearGradient>
+  <linearGradient id="a" y1="1">
+   <stop stop-color="#0f6" offset="0"/>
+   <stop stop-color="#0a4" offset="1"/>
+  </linearGradient>
+  <linearGradient id="b" x2="0" y1="1">
+   <stop stop-color="#cfdade" offset="0"/>
+   <stop stop-color="#eaeff2" offset="1"/>
+  </linearGradient>
+ </defs>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="M 4.178,1 C 3.5251,1 3,1.5344 3,2.199 V 3.5 H 14 V 2.199 C 14,1.5342 13.4752,1 12.822,1 Z" fill="url(#c)"/>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="m3 13v0.8008c0 0.6648 0.5248 1.199 1.178 1.199h8.644c0.6529 0 1.178-0.5344 1.178-1.199v-0.8008z" fill="url(#f)"/>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="m3 3.5v2.5h11v-2.5z" fill="url(#d)"/>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="m3 7v3h11v-3z" fill="url(#g)"/>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="m3 10v3h11v-3z" fill="url(#e)"/>
+ <path transform="translate(0) scale(.9999) translate(-4.267 -4.267) scale(4.267)" d="m5.5 2a0.5 0.5 0 0 0-0.5 0.5v2a0.5 0.5 0 0 0 0.5 0.5 0.5 0.5 0 0 0 0.5-0.5v-2a0.5 0.5 0 0 0-0.5-0.5z" fill="url(#b)"/>
+ <path transform="translate(0) scale(.9999) translate(-4.267 -4.267) scale(4.267)" d="m5.5 8a0.5 0.5 0 0 0-0.5 0.5v2a0.5 0.5 0 0 0 0.5 0.5 0.5 0.5 0 0 0 0.5-0.5v-2a0.5 0.5 0 0 0-0.5-0.5z" fill="url(#b)"/>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="m4.5 14c-0.277 0-0.5 0.223-0.5 0.5v1c0 0.277 0.223 0.5 0.5 0.5h1c0.277 0 0.5-0.223 0.5-0.5v-1c0-0.277-0.223-0.5-0.5-0.5z" fill="url(#a)"/>
+ <path transform="translate(0) scale(.9999) matrix(4.267 0 0 4.267 -4.267 -4.267)" d="m11.5 14c-0.277 0-0.5 0.223-0.5 0.5v1c0 0.277 0.223 0.5 0.5 0.5h1c0.277 0 0.5-0.223 0.5-0.5v-1c0-0.277-0.223-0.5-0.5-0.5z" fill="url(#a)"/>
+</svg>
